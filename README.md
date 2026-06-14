@@ -1,4 +1,4 @@
-# Polish IT Solutions - Corporate Website
+# IT Solutions - Corporate Website
 
 A modern, responsive corporate website built with HTML and Tailwind CSS for a Polish IT services company.
 
